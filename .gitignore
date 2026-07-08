@@ -1,0 +1,35 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Variables de entorno
+.env
+.env.*
+
+# Python cache y artefactos
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Pruebas y herramientas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Base de datos locales
+*.sqlite3
+*.db
+
+# Flask / instancia local
+instance/
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
